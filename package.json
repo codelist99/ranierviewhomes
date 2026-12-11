@@ -1,0 +1,27 @@
+{
+  "name": "rainerview-homes",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.html",
+  "scripts": {
+    "start": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/codelist99/ranierviewhomes.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/codelist99/ranierviewhomes/issues"
+  },
+  "homepage": "https://github.com/codelist99/ranierviewhomes#readme",
+  "devDependencies": {
+    "playwright": "^1.66.0",
+    "vite": "^7.2.4"
+  }
+}

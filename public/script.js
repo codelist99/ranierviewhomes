@@ -19,7 +19,8 @@ document.querySelector('#offer').onsubmit = async (event) => {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({
-        address: data.get('address'),
+        address: [data.get('street'), data.get('city'), `${data.get('state')} ${data.get('zip')}`]
+          .filter(Boolean).join(', '),
         listed: data.get('listed'),
         name: data.get('name'),
         phone: data.get('phone'),
